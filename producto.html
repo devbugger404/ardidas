@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ardídas - Todos los Productos</title>
+    <link rel="stylesheet" href="producto.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="navbar-left">
+            <a href="#" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 22H22L12 2Z" fill="currentColor" />
+                </svg>
+                Ardídas
+            </a>
+            <nav class="nav-menu">
+                <a href="/home.html">Home</a>
+                <a href="/producto.html">Productos</a>
+            </nav>
+        </div>
+        <div class="navbar-right">
+
+            <a href="#"><i class="fas fa-user-circle"></i></a>
+            <a href="/carrito.html"><i class="fas fa-shopping-bag cart-icon"></i></a>
+        </div>
+    </header>
+
+    <main class="container">
+        <aside class="sidebar">
+            <h3>Filtros</h3>
+
+            <div class="filter-section">
+                <h4>Marca</h4>
+                <label class="checkbox-container">Ardídas
+                    <input type="checkbox" checked="checked">
+                    <span class="checkmark"></span>
+                </label>
+                <label class="checkbox-container">Nuke
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                </label>
+                <label class="checkbox-container">Reebok
+                    <input type="checkbox">
+                    <span class="checkmark"></span>
+                </label>
+            </div>
+
+            <div class="filter-section">
+                <h4>Rango de Precio</h4>
+                <div class="price-range-inputs">
+                    <span>10 $</span>
+                    <span>500 $</span>
+                </div>
+                <div class="slider-container">
+                    <input type="range" min="10" max="500" value="10" class="slider" id="minPrice">
+                    <input type="range" min="10" max="500" value="500" class="slider" id="maxPrice">
+                </div>
+            </div>
+
+            <button class="btn btn-primary">Aplicar Filtros</button>
+            <button class="btn btn-secondary">Limpiar</button>
+        </aside>
+
+        <section class="products-content">
+            <div class="products-header">
+                <h2>Todos los Productos</h2>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar en Ardídas...">
+                </div>
+                <span class="product-count">Mostrando 24 de 128 productos</span>
+            </div>
+
+            <div class="product-grid">
+                <a href="detalle.html" class="product-card">
+                    <img src="https://images.unsplash.com/photo-1531414820157-85900253c428?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzF8fHNwb3J0c3dlYXJ8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+                        alt="Zapatillo Corredor Pro">
+                    <h3>Zapatillo Corredor Pro</h3>
+                    <p>129,99 $</p>
+                </a>
+                <a href="detalle.html" class="product-card">
+                    <img src="https://images.unsplash.com/photo-1605050825345-39bfc6eced70?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzV8fHNwb3J0c3dlYXJ8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500" alt="Bota Urbana">
+                    <h3>Bota Urbana</h3>
+                    <p>89,99 $</p>
+                </a>
+                <a href="detalle.html" class="product-card featured">
+                    <img src="https://images.unsplash.com/photo-1552364142-f06dd635a796?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzR8fHNwb3J0c3dlYXJ8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+                        alt="Explorador de Senda Flex">
+                    <h3>Explorador de Senda Flex</h3>
+                    <p>145,50 $</p>
+                </a>
+                <a href="detalle.html" class="product-card">
+                    <img src="https://images.unsplash.com/photo-1704827336211-67d8f6ab43df?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDB8fHNwb3J0c3dlYXJ8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+                        alt="Estilo Callejero Clásico">
+                    <h3>Estilo Callejero Clásico</h3>
+                    <p>75,00 $</p>
+                </a>
+                <a href="detalle.html" class="product-card">
+                    <img src="https://plus.unsplash.com/premium_photo-1664885647898-55693575f759?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDV8fHNwb3J0c3dlYXJ8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+                        alt="Entrenador Sigiloso">
+                    <h3>Entrenador Sigiloso</h3>
+                    <p>110,00 $</p>
+                </a>
+                <a href="detalle.html" class="product-card">
+                    <img src="https://images.unsplash.com/photo-1641578784369-bf2a6e0ef5f8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTJ8fHNwb3J0c3dlYXJ8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+                        alt="Corredor de Resistencia">
+                    <h3>Corredor de Resistencia</h3>
+                    <p>135,00 $</p>
+                </a>
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="pagination-arrow"><i class="fas fa-chevron-left"></i></a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">...</a>
+                <a href="#">8</a>
+                <a href="#" class="pagination-arrow"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer-container">
+        <div class="footer">
+            <div class="footer-column">
+                <h4>Comprar</h4>
+                <ul>
+                    <li><a href="#">Hombre</a></li>
+                    <li><a href="#">Mujer</a></li>
+                    <li><a href="#">Niños</a></li>
+                    <li><a href="#">Novedades</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">Contáctanos</a></li>
+                    <li><a href="#">Envíos</a></li>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a href="#">Sobre Andidas</a></li>
+                    <li><a href="#">Carreras</a></li>
+                    <li><a href="#">Prensa</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Mantente Conectado</h4>
+                <p class="email-text">Únete a nuestro boletín para las últimas novedades.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit">Ir</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2025 Ardidas, Inc. Todos los derechos reservados
+        </div>
+    </footer>
+</body>
+
+</html>
